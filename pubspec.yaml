@@ -1,0 +1,56 @@
+name: grama_sandesham
+description: A new Flutter project.
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.4.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Firebase core + auth + Firestore
+  firebase_core: ^3.4.0
+  firebase_auth: ^5.3.1
+  cloud_firestore: ^5.4.4
+
+  # Storage for images/videos in announcements
+  firebase_storage: ^12.1.0
+
+  # Push notifications (for later – when we add FCM)
+  firebase_messaging: ^15.0.0
+
+  # Media picking and display
+  image_picker: ^1.1.2
+  video_player: ^2.10.0
+  cached_network_image: ^3.3.1
+
+  # Open government website links in browser
+  url_launcher: ^6.3.0
+
+  # Local storage
+  shared_preferences: ^2.2.3
+
+  # Icons
+  cupertino_icons: ^1.0.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  flutter_launcher_icons: ^0.14.1
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/icon/app_icon.png"
+  min_sdk_android: 21
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/videos/village.mp4
+    - assets/icon/app_icon.png
